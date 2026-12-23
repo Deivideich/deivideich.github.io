@@ -44,3 +44,10 @@ p:has(> .sd-btn) { display: inline-block; margin: 0 .6rem .8rem 0; }
 .diagram text { fill: currentColor; text-anchor: middle; font-size: 14px; }
 .diagram .t { font-weight: 600; }
 .diagram .s { font-size: 12px; opacity: .8; }
+
+/* 3D board viewer */
+model-viewer { display: block; width: 100%; height: min(70vw, 520px); border-radius: 10px; --poster-color: transparent; }
+#view-3d { background: #3a5bc7; color: #fff; border: 0; border-radius: 8px; padding: .5rem 1rem; font-weight: 600; cursor: pointer; margin-bottom: 1.5rem; }
+#view-3d[hidden] { display: none; }
+#view-3d:disabled { opacity: .7; cursor: wait; }
+.viewer-hint { font-size: .9rem; opacity: .8; }

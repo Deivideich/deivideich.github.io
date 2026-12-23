@@ -6,8 +6,14 @@ A board designed to let a computer steer and brake a self-driving vehicle.
 .. figure:: /_static/images/vanttec-board-3d.webp
    :alt: 3D view of a green circuit board labeled Steppers Module, Rev C, February 2024
    :width: 620px
+   :figclass: board-3d
 
-   Revision C in 3D, from its design files. Some connectors and chips have no 3D model, so only their footprints show.
+   Revision C in 3D, from its design files. The connectors and the relay are simplified shapes, and the team's names are left off the back.
+
+.. raw:: html
+
+   <button id="view-3d" type="button" hidden>View in 3D (3 MB)</button>
+   <script src="../_static/vendor/board-viewer.js"></script>
 
 VantTec, a robotics research group at Tecnológico de Monterrey, developed the vehicle in collaboration with ZF Friedrichshafen. I was an electronics developer from April 2023 to March 2024.
 
