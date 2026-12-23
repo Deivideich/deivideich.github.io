@@ -1,0 +1,46 @@
+/* Home page */
+.hero { display: flex; align-items: center; gap: 2rem; margin: 1rem 0 2rem; }
+.hero img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.hero .hero-title { font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin: 0; }
+.hero .hero-role { color: var(--sy-c-link); font-weight: 600; margin: .4rem 0 .8rem; }
+.hero p { margin: 0; }
+.home-title h1, h1.home-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Project cards */
+.sd-card { border-radius: 12px; overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+.sd-card-hover:hover { transform: translateY(-3px); }
+.sd-card-img-top { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; background: #fff; }
+.contain-img .sd-card-img-top { object-fit: contain; }
+
+/* Key numbers */
+.stat .sd-card-title { font-size: 1.7rem; color: var(--sy-c-link); }
+
+figure img, video { border-radius: 10px; }
+video { width: 100%; height: auto; display: block; margin: 0 auto; }
+video.square { max-width: 480px; }
+
+@media (max-width: 640px) {
+  .hero { flex-direction: column; text-align: center; gap: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sd-card, .sd-card-hover:hover { transition: none; transform: none; }
+}
+
+/* Buttons */
+.sd-btn, .sd-btn:hover { text-decoration: none !important; border-radius: 8px; padding: .5rem 1rem; }
+.sd-btn-primary, .sd-btn-primary:hover { background: #3a5bc7 !important; border-color: #3a5bc7 !important; color: #fff !important; }
+.sd-btn-outline-primary { border-color: currentColor !important; color: #3a5bc7 !important; }
+.sd-btn-outline-primary:hover { background: #3a5bc7 !important; color: #fff !important; }
+html.dark .sd-btn-outline-primary { color: #9eb1ff !important; }
+p:has(> .sd-btn) { display: inline-block; margin: 0 .6rem .8rem 0; }
+
+/* Block diagram: follows the light and dark themes */
+.diagram { overflow-x: auto; margin: 1.5rem 0 .5rem; }
+.diagram svg { min-width: 680px; width: 100%; height: auto; display: block; }
+.diagram .b { fill: transparent; stroke: currentColor; stroke-opacity: .45; }
+.diagram .b.new { fill: #3a5bc7; fill-opacity: .16; stroke: #5b7be0; stroke-opacity: 1; stroke-width: 2; }
+.diagram .l { fill: none; stroke: currentColor; stroke-opacity: .7; stroke-width: 1.5; }
+.diagram .a { fill: currentColor; }
+.diagram text { fill: currentColor; text-anchor: middle; font-size: 14px; }
+.diagram .t { font-weight: 600; }
+.diagram .s { font-size: 12px; opacity: .8; }

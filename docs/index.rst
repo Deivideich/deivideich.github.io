@@ -1,81 +1,110 @@
-David Israel Vázquez Leal
-=========================
+.. rst-class:: home-title
 
-.. image:: /_static/images/file.jpg
-   :alt: David Vazquez
-   :width: 180px
-   :align: left
-   :class: pfp
+David Vázquez
+=============
 
-*Robotics & Digital Systems Engineer | Robotics Developer | Hardware & System Integration*
+.. raw:: html
 
-Hi, my name is **David**. I am passionate about robotics, embedded systems, hardware development, and system integration. Currently, I am working as a **Robotics Engineer at the National Institute of Advanced Industrial Science and Technology (AIST)** in Japan.
+   <div class="hero">
+     <img src="_static/images/file.jpg" alt="David Vázquez">
+     <div>
+       <p class="hero-title">David Vázquez</p>
+       <p class="hero-role">Robotics Engineer · Embedded Systems &amp; Machine Control</p>
+       <p>I'm a robotics engineer at AIST in Tokyo, where I make mobile manipulators see, pick and place. My other focus is embedded control for heavy machinery, and I started Open Heavy Machinery to work on it.</p>
+     </div>
+   </div>
 
+.. button-ref:: projects/index
+   :color: primary
+   :shadow:
 
+   See my projects
 
-----
+.. button-ref:: cv_page
+   :color: primary
+   :outline:
 
-Overview
---------
+   Read my CV
 
-I graduated from **Tecnológico de Monterrey** with a degree in Robotics and Digital Systems Engineering.  
+Featured projects
+-----------------
 
-I have participated in robotics competitions such as **RoboCup @Home** and the **Mexican Robotics Tournament**.  
+.. grid:: 1 1 2 2
+   :gutter: 3
 
-My work spans robot design, embedded systems, software development, hardware prototyping, and system integration. I enjoy tackling complex challenges and finding innovative solutions in robotics.
+   .. grid-item-card:: Open Heavy Machinery
+      :img-top: /_static/images/ohm-crane.webp
+      :img-alt: Simulated yellow mobile crane standing on its outriggers
+      :link: projects/ohm
+      :link-type: doc
 
-**Professional Experience:**
+      Test firmware for a diesel engine or a crane from your desk, over a real CAN bus.
 
-- Currently working as a Robotics Engineer at *Integrated Research Center for Advanced Manufacturing (IRCAM)*, AIST, Tokyo, Japan since September 2025.
-- Technical Staff at *CNRS-AIST Joint Robotics Laboratory* from September 2024 to February 2025.  
-- Member of robotics team `Roborregos <https://roborregos.com>`_ from 2022-2025 — software development, hardware integration, mentoring.  
-- Member of robotics research team `Vanttec <https://vanttec.com>`_ from 2023–2025 — hardware design, embedded systems, robotics projects.
+   .. grid-item-card:: CEATEC 2026 demo
+      :img-top: /_static/images/ceatec-setup.webp
+      :img-alt: Robot arm over a table with a chain, a ring and a cylinder
+      :link: projects/ceatec
+      :link-type: doc
 
-----
+      A robot arm learned to wrap a chain and place its ring, using a diffusion policy.
+
+   .. grid-item-card:: Autonomous pick and place
+      :img-top: /_static/images/callm-pick-poster.webp
+      :img-alt: Mobile manipulator reaching into a yellow tray, next to its 3D map
+      :link: projects/callm_tokyo
+      :link-type: doc
+
+      CALL-M finds an object, plans around obstacles and picks it up.
+
+   .. grid-item-card:: Omnidirectional base for FRIDA
+      :img-top: /_static/images/frida.webp
+      :img-alt: FRIDA, the RoBorregos service robot
+      :link: projects/omnibase
+      :link-type: doc
+      :class-card: contain-img
+
+      Embedded architecture for the mobile base of a RoboCup\@Home robot.
+
+:doc:`See all projects <projects/index>`
+
+Experience
+----------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 28 50 22
+
+   * - Role
+     - Where
+     - When
+   * - Robotics Engineer
+     - AIST, Integrated Research Center for Advanced Manufacturing, Tokyo
+     - Sep 2025 – Present
+   * - Technical Staff
+     - CNRS-AIST Joint Robotics Laboratory, Tsukuba
+     - Oct 2024 – Jan 2025
+   * - Electronics Project Manager
+     - `RoBorregos <https://www.roborregos.com>`__, Monterrey
+     - Nov 2022 – Jun 2025
+   * - Electronics Developer
+     - `VantTec <https://www.vanttec.com/>`__, Monterrey
+     - Apr 2023 – Mar 2024
+
+I hold a B.Eng. in Robotics and Digital Systems from Tecnológico de Monterrey (2021 – 2025), with Ceneval's EGEL Excellence Performance Award.
 
 Skills
 ------
 
-**Programming Languages**
-   - Python, C/C++, MATLAB, Arduino, ROS, ROS2
-
-**Hardware & Electronics**
-   - Microcontrollers: ESP32, STM32, Arduino  
-   - Single-board computers: Raspberry Pi, NVIDIA Jetson  
-   - Sensors & actuators, PCB design, circuit prototyping  
-   - Oscilloscope, power supply, function generator, multimeter  
-   - Communication protocols: I2C, SPI, UART, CAN, Serial  
-   - Tools: KiCAD, EasyEDA
-
-**Robotics**
-   - Robot design & kinematics, SLAM, Navigation Stack 2  
-   - MoveIt framework, Robot simulation (Gazebo, RViz)  
-
-**Other Skills**
-   - GitHub (version control & CI), Agile methodologies (Scrum, Kanban)  
-   - Model V for embedded systems & hardware development  
-   - Documentation with **Sphinx** and **Doxygen**
-
-----
-
-Resume
-------
-
-Download my CV: `PDF <_static/pdf/David_Vazquez_CV.pdf>`_
-
-GitHub: `https://github.com/deivideich <https://github.com/deivideich>`_
-
-LinkedIn: `https://linkedin.com/in/divl <https://linkedin.com/in/divl>`_
-
-----
-
-Projects
---------
-
-Here are some of my featured projects:
+:Embedded: C, STM32, ESP32, FreeRTOS, CAN, J1939, I2C, SPI, UART, FPGA
+:Hardware: KiCad, Altium, multilayer PCBs, lab instruments
+:Robotics: C++, Python, ROS2, MoveIt2, Nav2, Gazebo, MuJoCo, behavior trees
+:Perception: PCL, YOLO, OctoMap, RealSense, ZED, Orbbec, LiDAR
+:Tools: Docker, Git, CI, Sphinx, Doxygen
+:Languages: Spanish (native), English (C2, TOEFL iBT, Dec 2026)
 
 .. toctree::
-   :maxdepth: 1
+   :hidden:
 
-   projects/callm_tokyo
-   projects/callm_tsukuba
+   projects/index
+   publications
+   cv_page

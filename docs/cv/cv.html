@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- Source of docs/_static/pdf/David_Vazquez_CV.pdf. To rebuild it, run docs/cv/build.sh -->
+<html lang="en"><head><meta charset="utf-8"><title>David Israel Vázquez Leal - CV</title>
+<style>
+@page { size: Letter; margin: 8mm 14mm; }
+* { box-sizing: border-box; }
+body { font: 9.8pt/1.27 Lato, Carlito, sans-serif; margin: 0; color: #000; }
+h1 { font-size: 18pt; text-align: center; margin: 0; }
+.contact { text-align: center; margin: 1mm 0 0; }
+a { color: inherit; text-decoration: none; }
+h2 { font-size: 12.5pt; border-top: .6pt solid #000; margin: 1.8mm 0 .6mm; padding-top: .8mm; }
+.row { display: flex; justify-content: space-between; gap: 4mm; margin-left: 3mm; }
+.b { font-weight: 700; } .i { font-style: italic; }
+ul { margin: .3mm 0 .9mm 3mm; padding-left: 4.5mm; }
+p.s { margin: 0 0 .3mm 3mm; }
+</style></head><body>
+<h1>David Israel Vázquez Leal</h1>
+<p class="contact">Tokyo, Japan · <a href="mailto:david_vl2003@hotmail.com">david_vl2003@hotmail.com</a> · <a href="https://deivideich.github.io">deivideich.github.io</a> · <a href="https://github.com/Deivideich">github.com/Deivideich</a> · <a href="https://www.linkedin.com/in/divl">linkedin.com/in/divl</a></p>
+
+<h2>Experience</h2>
+<div class="row b"><span>AIST IRCAM (Integrated Research Center for Advanced Manufacturing)</span><span>Tokyo, Japan</span></div>
+<div class="row i"><span>Robotics Engineer</span><span>Sep 2025 – Present</span></div>
+<ul>
+<li>Integrated a ROS2 mobile manipulation platform with a UR5e arm, Jetson, Intel NUC, LiDAR and stereo cameras.</li>
+<li>Designed and implemented an autonomous pick-and-place pipeline: perception, grasping, motion planning and task control.</li>
+<li>Created an official AIST demo for CEATEC 2026, in which a robot arm wraps a chain and places its ring using a diffusion policy: designed the task and the demo, trained the policy and managed the deployment.</li>
+<li>Adapting the pipeline to a Unitree G1 humanoid: 6 of 9 object positions completed end to end in simulation.</li>
+</ul>
+<div class="row b"><span>CNRS-AIST JRL (Joint Robotics Laboratory)</span><span>Tsukuba, Japan</span></div>
+<div class="row i"><span>Technical Staff</span><span>Oct 2024 – Jan 2025</span></div>
+<ul>
+<li>Designed from scratch a semi-autonomous pipeline for a mobile manipulator to pick unknown objects from store shelves; it completed 30 of 45 picks on the real robot.</li>
+<li>Integrated a UR5e arm, RealSense and ZED cameras and a Jetson Orin Nano through custom ROS2 interfaces, with MoveIt2 planning.</li>
+</ul>
+<div class="row b"><span>RoBorregos</span><span>Monterrey, Mexico</span></div>
+<div class="row i"><span>Electronics Project Manager (Electronics &amp; Software)</span><span>Nov 2022 – Jun 2025</span></div>
+<ul>
+<li>Led electronics development and coordinated the navigation subteam for the RoboCup@Home robot.</li>
+<li>Designed the embedded architecture of a custom omnidirectional base (Jetson, LiDAR, ODrive motor controllers over CAN) and built its first simulation. The team completed the base, which competed at RoboCup@Home 2026 in South Korea.</li>
+<li>Competed at RoboCup@Home 2024 (Eindhoven, Netherlands); 2nd place in @Home at the Mexican Robotics Tournament, 2024 and 2025.</li>
+</ul>
+<div class="row b"><span>VantTec (industry collaboration with ZF Friedrichshafen)</span><span>Monterrey, Mexico</span></div>
+<div class="row i"><span>Electronics Developer, Robotics Research Group</span><span>Apr 2023 – Mar 2024</span></div>
+<ul>
+<li>Designed revision C of a 4-layer STM32 board, taken through manufacturing, to control the NEMA 34 steering and braking motors of an autonomous vehicle over CAN.</li>
+<li>Tested and debugged braking firmware with the team: stepper control and CAN reception.</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="row b"><span>Open Heavy Machinery (open source) · <a href="https://open-heavy-machinery.github.io">open-heavy-machinery.github.io</a></span><span class="i" style="font-weight:400">Nov 2026 – Present</span></div>
+<ul>
+<li>Founder and maintainer of open tools to test embedded controllers against simulated heavy machinery over a real CAN bus.</li>
+<li>Wrote the first prototype in C: a diesel engine model that exchanges SAE J1939 messages over SocketCAN.</li>
+<li>The project now runs hardware-in-the-loop tests with STM32G4 boards, a crane in MuJoCo and automatic fault injection. In real time, the reference controller passed all 101 criteria across 8 crane scenarios.</li>
+</ul>
+
+<h2>Publications</h2>
+<ul>
+<li>“Development of a semi-autonomous manipulation pipeline for robotic shelf-picking operations”. First author, IEEE/SICE SII 2026.</li>
+<li>“Software Toolkit for RoboCup@Home: A Modular and Hierarchical Architecture for Service Robots”. Co-first author, IEEE ICRCA 2026.</li>
+</ul>
+
+<h2>Skills</h2>
+<p class="s"><b>Embedded:</b> C, STM32, ESP32, FreeRTOS, CAN, J1939, I2C, SPI, UART, FPGA, hardware-in-the-loop testing</p>
+<p class="s"><b>Hardware:</b> KiCad, Altium, multilayer PCB design</p>
+<p class="s"><b>Robotics:</b> C++, Python, MATLAB, ROS2, MoveIt2, Nav2, Gazebo, MuJoCo, behavior trees, diffusion policies</p>
+<p class="s"><b>Perception:</b> PCL, YOLO, RealSense, ZED, Orbbec, LiDAR</p>
+<p class="s"><b>Tools:</b> Git, Docker, Linux, Sphinx, Doxygen &nbsp; <b>Languages:</b> Spanish (native), English (C2, TOEFL iBT, Dec 2026)</p>
+
+<h2>Education</h2>
+<div class="row b"><span>Tecnológico de Monterrey (ITESM)</span><span>Monterrey, Mexico</span></div>
+<div class="row i"><span>B.Eng. in Robotics and Digital Systems (GPA: 96.06/100)</span><span>Aug 2021 – Jul 2025</span></div>
+<p class="s">Ceneval’s EGEL Excellence Performance Award</p>
+</body></html>

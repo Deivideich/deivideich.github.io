@@ -1,84 +1,52 @@
-Autonomous Mobile Manipulator Integration (AIST, Japan)
-========================================================
+Autonomous pick and place with CALL-M
+=====================================
 
-.. image:: /_static/images/callm.png
-   :alt: CALL-M autonomous mobile manipulator system
-   :width: 400px
-   :align: center
+A mobile manipulator that finds an object, picks it up and places it somewhere else on its own.
 
-|
+.. raw:: html
 
-**Professional System Integration** | *Integrated Research Center for Advanced Manufacturing (IRCAM)*
+   <figure>
+     <video controls muted loop playsinline preload="metadata" poster="../_static/images/callm-pick-poster.webp" aria-label="CALL-M picks a metal profile from a tray while the 3D map updates">
+       <source src="../_static/video/callm-pick.mp4" type="video/mp4">
+     </video>
+     <figcaption>Picking metal profiles from a tray, sped up 3×. The inset shows the obstacles the robot sees.</figcaption>
+   </figure>
 
-National Institute of Advanced Industrial Science and Technology (AIST), Tokyo, Japan
+This is my main work at AIST's Integrated Research Center for Advanced Manufacturing in Tokyo. It started from the :doc:`shelf-picking pipeline <callm_tsukuba>`, where a person had to point at each object. Now the robot recognizes the object by itself.
 
-Project Summary
----------------
+What the robot does
+-------------------
 
-Designed and implemented a comprehensive integration system for autonomous mobile manipulators, combining vision, navigation, and manipulation capabilities for advanced research applications. The project focused on creating a unified ROS2-based platform that enables seamless coordination between multiple robotic subsystems.
+1. Recognizes the object with a camera and a vision model
+2. Builds a 3D map of what surrounds it
+3. Chooses a grasp and plans a path that avoids obstacles
+4. Picks the object, finds a free spot and places it
 
-Key Achievements
-----------------
+On the real robot, a pick takes about 92 seconds, from detecting the object to checking that it is held.
 
-✅ **Full System Integration**: Successfully integrated multiple robotic components into a cohesive autonomous system
+The complete task in simulation
+-------------------------------
 
-✅ **Advanced Autonomy**: Implemented autonomous pick-and-place operations with real-time navigation
+.. raw:: html
 
-✅ **Research Impact**: Contributed to cutting-edge robotics research at Japan's premier industrial research institute
+   <figure>
+     <video controls muted loop playsinline preload="metadata" poster="../_static/images/callm-sim-poster.webp" aria-label="Simulated CALL-M drives to a table, picks a metal profile and takes it to another table">
+       <source src="../_static/video/callm-simulation.mp4" type="video/mp4">
+     </video>
+     <figcaption>Left: the robot in Gazebo. Right: its map in RViz. Sped up 10×.</figcaption>
+   </figure>
 
-✅ **Production-Ready**: Delivered containerized, documented system ready for research deployment
+In Gazebo, the robot drives to a table, picks up a metal profile, takes it to another table and places it. A teammate developed most of the navigation, and I connected it with the manipulation.
 
-Technical Stack
----------------
+What I did
+----------
 
-**Hardware Components:**
-  * **UR5e Robotic Arm** - 6-DOF collaborative robot for precision manipulation
-  * **TriOrb Mobile Base** - Omnidirectional mobile platform for navigation
-  * **Intel RealSense D435i** - RGB-D camera for visual perception
-  * **Robotiq 2F-85 Gripper** - Adaptive gripper for object manipulation
-  * **RPLidar A1M8** - 360° laser scanner for SLAM and obstacle detection
+- Integrated the arm, cameras, LiDAR and onboard computers in ROS2
+- Designed and built the manipulation pipeline, from perception to placing
+- Built the simulation used to test it before running it on the robot
+- Wrote the documentation the team uses to run it
 
-**Software Architecture:**
-  * **ROS2 Humble** - Core robotics middleware with custom integration wrappers
-  * **MoveIt2** - Motion planning and manipulation framework
-  * **Navigation2** - Autonomous navigation stack
-  * **SLAM Toolbox** - Simultaneous localization and mapping
-  * **PCL & OpenCV** - Point cloud processing and computer vision
-  * **Docker** - Containerized deployment and environment management
+The robot
+---------
 
-**Development & Documentation:**
-  * Custom server nodes for system orchestration and control
-  * Comprehensive documentation using Sphinx and Doxygen
-  * Modular architecture for research flexibility
-
-Core Capabilities
------------------
-
-**Autonomous Navigation**
-   Complete mapping and path planning in dynamic environments
-
-**Precision Manipulation** 
-   Object detection, grasping, and placement with sub-centimeter accuracy
-
-**Visual Perception**
-   Real-time object recognition and 3D scene understanding
-
-**System Integration**
-   Seamless coordination between mobile base and robotic arm
-
-Impact & Applications
---------------------
-
-This integration enables researchers to:
-
-* Conduct advanced human-robot interaction studies
-* Develop and test autonomous manufacturing processes  
-* Advance mobile manipulation algorithms in real-world scenarios
-* Accelerate robotics research through a ready-to-use platform
-
-Links & Resources
------------------
-
-- 🔗 `CALL-M Robot Platform <https://unit.aist.go.jp/isri/isri-jrl/en/robots.html>`_
-- 🏢 `AIST Intelligent Systems Research Institute <https://unit.aist.go.jp/isri/en/>`_
-
+UR5e arm · Robotiq 2F-85 gripper · TriOrb omnidirectional base · depth camera on the wrist · LiDAR · NVIDIA Jetson and Intel NUC
